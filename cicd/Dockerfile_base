@@ -1,7 +1,0 @@
-FROM golang:1.21.7-alpine AS builder
-RUN sed -i 's/dl-cdn.alpinelinux.org/mirrors.ustc.edu.cn/g' /etc/apk/repositories && \
-    apk add --no-cache ca-certificates git gcc g++ linux-headers
-WORKDIR /data
-COPY ./go.mod ./go.sum ./
-RUN export GO111MODULE=on && go mod download
-# RUN export GO111MODULE=on && export GOPROXY=https://proxy.golang.com.cn,direct && go mod download
