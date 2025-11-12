@@ -1,0 +1,1 @@
+abigen --abi=evm/bridge.abi --pkg=evm --out=evm/bridge.go

@@ -1,0 +1,14 @@
+app:
+  env: dev
+  host: 127.0.0.1
+  port: 8081
+log:
+  level: "dev"
+# amax rpc节点
+#amax_rpc: "https://chain.amaxtest.com"
+amax_rpc: "https://chain.amaxtest.com"
+eva_rpc: "https://tntrpc.evascan.io"
+bsc_rpc: "https://bsc-testnet.drpc.org"
+main_chain_token:
+  - "amax:amax"
+paylink_url: "https://api.paylink.coinq.cz"
